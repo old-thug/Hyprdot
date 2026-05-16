@@ -1,0 +1,17 @@
+
+@define-color bg0 #1e2227; /* Darker background */
+@define-color bg1 #282c34; /* Default background */
+@define-color bg2 #353b45; /* Lighter background */
+@define-color bg3 #3e4452; /* Visual selection / UI elements */
+
+@define-color fg0 #e6e6e6; /* High contrast text */
+@define-color fg1 #abb2bf; /* Normal text */
+@define-color fg2 #5c6370; /* Muted/Comment text */
+
+@define-color red    #e06c75;
+@define-color orange #d19a66;
+@define-color yellow #e5c07b;
+@define-color green  #98c379;
+@define-color cyan   #56b6c2;
+@define-color blue   #61afef;
+@define-color purple #c678dd;

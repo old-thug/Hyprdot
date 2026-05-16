@@ -1,0 +1,109 @@
+@import "colors/one-dark.css";
+
+* {
+    border: 10px;
+    border-radius: 0;
+    font-family: "Iosevka Nerd Font", "Roboto", "Helvetica", "Arial", sans-serif;
+    font-size: 12px;
+    min-height: 0;
+}
+
+window#waybar {
+    background: transparent; /* Makes the bar itself invisible for a floating look */
+    color: @fg1;
+}
+
+/* Common Module Styling */
+#clock,
+#workspaces,
+#tray,
+#pulseaudio,
+#network,
+#battery,
+#custom-notification {
+    background-color: @bg1;
+    padding: 0px 10px;
+    margin: 0px 5px;
+    /* border: 1px solid @bg3; */
+    border-radius: 3px;
+}
+
+/* Left Modules */
+#clock {
+    color: @purple;
+    font-weight: bold;
+}
+
+#workspaces {
+    padding: 0 5px;
+}
+
+#workspaces button {
+    padding: 0 8px;
+    color: @fg2;
+    background: transparent;
+}
+
+#workspaces button.active {
+    color: @blue;
+}
+
+#workspaces button.urgent {
+    color: @red;
+}
+
+#workspaces button:hover {
+    background: @bg2;
+    color: @fg1;
+}
+
+/* Center Modules */
+#tray {
+    background-color: @bg0; /* Slightly darker to distinguish center */
+}
+
+/* Right Modules */
+#pulseaudio {
+    color: @blue;
+}
+
+#pulseaudio.muted {
+    color: @fg2;
+}
+
+#network {
+    color: @cyan;
+}
+
+#network.disconnected {
+    color: @orange;
+}
+
+#battery {
+    color: @green;
+}
+
+#battery.warning {
+    color: @orange;
+}
+
+#battery.critical:not(.charging) {
+    color: @red;
+}
+
+#custom-notification {
+    color: @yellow;
+    padding-right: 20px; /* Adjusting for the icon size */
+}
+
+/* Calendar Styling (Inside Tooltip) */
+tooltip {
+    background: @bg0;
+    border: 1px solid @bg3;
+    border-radius: 8px;
+}
+
+tooltip label {
+    color: @fg1;
+}
+
